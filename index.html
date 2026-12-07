@@ -117,7 +117,7 @@
     font-size: 12px; font-weight: 600; letter-spacing: 0.1em;
     text-transform: uppercase; color: var(--subtle); margin-bottom: 1rem;
   }
-
+  .section-gap { margin-top: 2.5rem; }
   /* PROJECT GRID */
   .project-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
 
@@ -321,7 +321,7 @@
       <a class="nav-item active" href="#" onclick="showTab('home',this);return false;">Home</a>
       <a class="nav-item" href="#" onclick="showTab('publications',this);return false;">Publications</a>
       <a class="nav-item" href="#" onclick="showTab('projects',this);return false;">Projects</a>
-      <a class="nav-item" href="#" onclick="showTab('cv',this);return false;">CV</a>
+      <a class="nav-item" href="/files/Park_Minjeong_CV.pdf" target="_blank" rel="noopener">CV</a>
     </nav>
 
     <div class="content">
@@ -332,31 +332,49 @@
           <h2>About me</h2>
           <p>
            Hello! I'm a <strong>HAI researcher at Columbia University</strong>, 
-           studying <strong>Cognitive Science</strong>. My research backgrounds are in <strong>affective cognition</strong> 
+           studying <strong>Cognitive Science</strong>. My research background is in <strong>affective cognition</strong> 
            and <strong>AI-mediated learning and communication</strong>. I'm actively seeking PhD positions 
-           for this fall 2027 cycle!      
+           for the fall 2027 cycle!      
            </p>
         </div>
 
         <div class="section-label">Featured Research</div>
         <div class="project-grid">
 
-          <div class="project-card" onclick="openModal('uav')">
+ <div class="project-card" onclick="openModal('aiid')">
             <div class="card-img">
-              <img src="images/Figure_1.jpg" alt="">
+              <img src="images/AIID.png" alt="AI-related harm incidents by theme, K-12 vs. higher education">
+            </div>
+            <div class="card-body">
+              <span class="card-badge badge-preparation">Under review, November 2026</span>
+              <div class="card-title">Where AI-Related Harm Occurs in Education: An Analysis of Incidents Involving Teenagers and Young Adults</div>
+              <div class="card-journal">International Journal of Artificial Intelligence in Education</div>
+              <div class="card-desc">First author; in charge of data coding, data analysis, and drafting manuscript</div>
+              <div class="card-chips">
+                <span class="chip">Data Coding</span>
+                <span class="chip">Thematic Analysis</span>
+                <span class="chip">AIID</span>
+              </div>
+            </div>
+          </div>
+
+
+      <div class="project-card" onclick="openModal('uav')">
+            <div class="card-img">
+              <img src="images/Students_perceptions_of_feedback.png" alt="Learners' perceptions of feedback source: five themes">
             </div>
             <div class="card-body">
               <span class="card-badge badge-preparation">Under review, July 2026</span>
-              <div class="card-title">Effects of Human and AI Feedback on Learner Engagement and Performance: A Scoping Study</div>
-             <div class="card-journal">International Journal of Educational Technology in Higher Education</div> 
-             <div class="card-desc">First author; in charge of data collection, data analysis, drafting manuscript, and coordinating research process </div>
+              <div class="card-title">Students’ Perceptions of AI-Generated and Human-Generated Feedback in Higher Education: A Scoping Study</div>
+              <div class="card-journal">International Journal of Educational Technology in Higher Education</div>
+              <div class="card-desc">First author; in charge of data collection, data analysis, drafting manuscript, and coordinating research process</div>
               <div class="card-chips">
                 <span class="chip">Data Collection</span>
                 <span class="chip">Thematic Analysis</span>
                 <span class="chip">Scoping study</span>
               </div>
             </div>
-          </div>
+      </div>
 
           <div class="project-card" onclick="openModal('eacnn')">
             <div class="card-img">
@@ -374,6 +392,23 @@
                 <span class="chip">AERA 2027</span>
               </div>
             </div>
+
+            <div class="project-card" onclick="openModal('disclosure')">
+            <div class="card-img">
+              <img src="images/selfdisclosure.jpg" alt="Emotional usage and disclosure intimacy">
+            </div>
+            <div class="card-body">
+              <span class="card-badge badge-progress">In progress, April 2026</span>
+              <div class="card-title">Self-Disclosure to AI vs. Human When Sharing Failure Experience</div>
+              <div class="card-journal">Columbia University</div>
+              <div class="card-desc">PI; advised by Dr. Xiaodong Lin-Siegler</div>
+              <div class="card-chips">
+                <span class="chip">Self-Disclosure</span>
+                <span class="chip">AI vs. Human</span>
+                <span class="chip">Failure Experience</span>
+              </div>
+            </div>
+          </div>
           </div>
         </div>
       </div>
@@ -382,6 +417,7 @@
       <!-- PUBLICATIONS -->
       <div class="tab-section" id="tab-publications">
         <div class="section-label" style="margin-bottom:1.2rem">Publications</div>
+       <div class="pub-list">
  
           <!-- PUB 1 -->
           <div class="pub-card">
@@ -418,7 +454,6 @@
               </div>
             </div>
           </div>
-
         </div>
 
     <!-- Conference papers & presentations -->
@@ -467,113 +502,60 @@
          
       <!-- PROJECTS -->
       <div class="tab-section" id="tab-projects">
-        <div class="section-label">All Projects</div>
+
+        <div class="section-label">Data Mining Projects</div>
         <a class="card-link" href="https://github.com/mingzung2da/Data-mining-projects" target="_blank" rel="noopener">Data mining ML projects →</a>
 
-        <div class="section-label section-gap">Research in Progress</div>
-        <div class="project-grid">
+        <div class="section-label section-gap" style="margin-bottom:1.2rem">Research in Progress</div>
+        <div class="pub-list">
 
-          <!-- PROJECT 1 -->
-          <div class="project-card" onclick="openModal('r21')">
-            <div class="card-img">
-              <!-- To add an image later, replace the placeholder div below with: <img src="images/Figure_3.jpg" alt=""> -->
-              <div class="card-img-placeholder">
-                <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
-                <span>image coming soon</span>
-              </div>
-            </div>
-            <div class="card-body">
-              <span class="card-badge badge-preparation">In preparation, expected June 2027</span>
-              <div class="card-title">Trust in AI and Mental Health Help-Seeking</div>
-              <div class="card-journal">NIH NIMH R21</div>
-              <div class="card-desc">Co-Investigator; with Dr. Jennifer J. Chen and Dr. Fei Shen</div>
-              <div class="card-chips">
-                <span class="chip">Trust in AI</span>
-                <span class="chip">Mental Health</span>
-                <span class="chip">Grant Proposal</span>
+          <div class="pub-card" onclick="openModal('r21')">
+            <div class="pub-info">
+              <div class="pub-title-text">Trust in AI and Mental Health Help-Seeking</div>
+              <div class="pub-venue">Co-Investigator · with Dr. Jennifer J. Chen and Dr. Fei Shen</div>
+              <div class="pub-links">
+                <span class="card-badge badge-preparation" style="font-size:10px;padding:2px 8px;margin:0">In preparation, expected June 2027 · NIH NIMH R21</span>
               </div>
             </div>
           </div>
 
-          <!-- PROJECT 2 -->
-          <div class="project-card" onclick="openModal('trust')">
-            <div class="card-img">
-              <!-- To add an image later, replace the placeholder div below with: <img src="images/Figure_4.jpg" alt=""> -->
-              <div class="card-img-placeholder">
-                <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
-                <span>image coming soon</span>
-              </div>
-            </div>
-            <div class="card-body">
-              <span class="card-badge badge-progress">IRB approved · In progress, September 2026</span>
-              <div class="card-title">How Cognitive and Affective Trust Change during Social Chatbot Use</div>
-              <div class="card-journal">Kean University</div>
-              <div class="card-desc">Co-PI; with Dr. Jennifer J. Chen (PI) and Dr. Fei Shen (Co-PI)</div>
-              <div class="card-chips">
-                <span class="chip">Cognitive Trust</span>
-                <span class="chip">Affective Trust</span>
-                <span class="chip">Social Chatbot</span>
+          <div class="pub-card" onclick="openModal('trust')">
+            <div class="pub-info">
+              <div class="pub-title-text">How Cognitive and Affective Trust Change during Social Chatbot Use</div>
+              <div class="pub-venue">Co-PI · with Dr. Jennifer J. Chen (PI) and Dr. Fei Shen (Co-PI)</div>
+              <div class="pub-links">
+                <span class="card-badge badge-progress" style="font-size:10px;padding:2px 8px;margin:0">In progress · IRB approved, September 2026 · Kean University</span>
               </div>
             </div>
           </div>
 
-          <!-- PROJECT 3 -->
-          <div class="project-card" onclick="openModal('disclosure')">
-            <div class="card-img">
-              <!-- To add an image later, replace the placeholder div below with: <img src="images/Figure_5.jpg" alt=""> -->
-              <div class="card-img-placeholder">
-                <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
-                <span>image coming soon</span>
-              </div>
-            </div>
-            <div class="card-body">
-              <span class="card-badge badge-progress">IRB approved · In progress, April 2026</span>
-              <div class="card-title">Self-Disclosure to AI vs. Human When Sharing Failure Experience</div>
-              <div class="card-journal">Columbia University</div>
-              <div class="card-desc">PI; advised by Dr. Xiaodong Lin-Siegler</div>
-              <div class="card-chips">
-                <span class="chip">Self-Disclosure</span>
-                <span class="chip">AI vs. Human</span>
-                <span class="chip">Failure Experience</span>
+          <div class="pub-card" onclick="openModal('disclosure')">
+            <div class="pub-info">
+              <div class="pub-title-text">Self-Disclosure to AI vs. Human When Sharing Failure Experience</div>
+              <div class="pub-venue">PI · advised by Dr. Xiaodong Lin-Siegler</div>
+              <div class="pub-links">
+                <span class="card-badge badge-progress" style="font-size:10px;padding:2px 8px;margin:0">In progress · IRB approved, April 2026 · Columbia University</span>
               </div>
             </div>
           </div>
 
-          <!-- PROJECT 4 -->
-          <div class="project-card" onclick="openModal('parental')">
-            <div class="card-img">
-              <!-- To add an image later, replace the placeholder div below with: <img src="images/Figure_6.jpg" alt=""> -->
-              <div class="card-img-placeholder">
-                <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
-                <span>image coming soon</span>
-              </div>
-            </div>
-            <div class="card-body">
-              <span class="card-badge badge-progress">In progress, September 2026</span>
-              <div class="card-title">AI-Mediated Parental Support in Informal Mathematics Learning</div>
-              <div class="card-journal">University of Notre Dame</div>
-              <div class="card-desc">Co-author; with Dr. Yoojin Han (PI), Dr. Jennifer J. Chen, and Eunsuk Kim</div>
-              <div class="card-chips">
-                <span class="chip">Parental Support</span>
-                <span class="chip">Math Learning</span>
-                <span class="chip">AI-Mediated Learning</span>
+          <div class="pub-card" onclick="openModal('parental')">
+            <div class="pub-info">
+              <div class="pub-title-text">AI-Mediated Parental Support in Informal Mathematics Learning</div>
+              <div class="pub-venue">Co-author · with Dr. Yoojin Han (PI), Dr. Jennifer J. Chen, and Eunsuk Kim</div>
+              <div class="pub-links">
+                <span class="card-badge badge-progress" style="font-size:10px;padding:2px 8px;margin:0">In progress, September 2026 · University of Notre Dame</span>
               </div>
             </div>
           </div>
 
         </div>
       </div>
-  
-        <div class="tab-section" id="tab-cv">
-        <div class="cv-section">
-        <div style="margin-top:2rem">
-          <a class="pub-link" href="/files/Park_Minjeong_CV.pdf" target="_blank">↓ Download full CV (PDF)</a>
-        </div>
-      </div>
-    </div>
 
-
-
+      </div><!-- /content -->
+  </div><!-- /main -->
+</div><!-- /layout -->
+ 
 <!-- MODAL OVERLAY -->
 <div class="modal-overlay" id="modalOverlay" onclick="closeModalOutside(event)">
   <div class="modal" id="modalBox">
@@ -596,11 +578,11 @@ const projects = {
   eacnn: {
     badge: '<span class="card-badge badge-preparation">Under review</span>',
     title: 'Early Childhood Teachers’ Adoption and Adaptation of AI: An Interview Study',
-    meta: 'Collaborate with Columbia University & Kean University & University of Massachusetts Boston · July 2026',
-    goal: 'Examine Early Childhood Teachers Adoption and Adaptation of AI in Teaching',
+    meta: 'Collaboration with Columbia University, Kean University & University of Massachusetts Boston · July 2026',
+    goal: 'Examine Early Childhood Teachers' Adoption and Adaptation of AI in Teaching',
     detail: 'Data coded following POWER framework, identified five themes regarding ECE teachers current experience with AI in adoption and adaptation in classroom',
     status: 'Under review',
-    chips: ['Early Childhood Education', 'Teacher Perceptions', 'Ethical Consideration ', 'POWER Framework']
+    chips: ['Early Childhood Education', 'Teacher Perceptions', 'Ethical Considerations', 'POWER Framework']
   },
 
   r21: {
@@ -618,7 +600,7 @@ const projects = {
     meta: 'Kean University · Co-PI with Dr. Jennifer J. Chen (PI) & Dr. Fei Shen (Co-PI) · September 2026',
     goal: '[Add project goal]',
     detail: '[Add project details]',
-    status: 'IRB approved, in progress',
+    status: 'In progress; IRB approved',
     chips: ['Cognitive Trust', 'Affective Trust', 'Social Chatbot', 'Human-AI Interaction']
   },
   disclosure: {
@@ -627,7 +609,7 @@ const projects = {
     meta: 'Columbia University · PI · Advisor: Dr. Xiaodong Lin-Siegler · April 2026',
     goal: '[Add project goal]',
     detail: '[Add project details]',
-    status: 'IRB approved; pilot data analyzed, main data collection in progress',
+    status: 'In progress; IRB approved; pilot data analyzed, data collection ongoing',
     chips: ['Self-Disclosure', 'AI vs. Human', 'Failure Experience', 'Affective Cognition']
   },
   parental: {
@@ -638,6 +620,15 @@ const projects = {
     detail: '[Add project details]',
     status: 'In progress; literature search underway, data charting next',
     chips: ['Parental Support', 'Informal Math Learning', 'AI-Mediated Learning']
+  },
+   aiid: {
+    badge: '<span class="card-badge badge-preparation">Under review</span>',
+    title: 'Where AI-Related Harm Occurs in Education: An Analysis of Incidents Involving Teenagers and Young Adults',
+    meta: 'Park M., Chen J.J., & Kim E. · November 2026',
+    goal: 'Examine where AI-related harms occur in education for teenagers and young adults, using incidents from the AI Incident Database (AIID)',
+    detail: '94 education-related incidents (K-12: 70, higher education: 24) independently coded by two coders (Cohen’s kappa = .92) into five themes',
+    status: 'Under review, International Journal of Artificial Intelligence in Education',
+    chips: ['AI Incident Database', 'AI Harm', 'K-12', 'Higher Education', 'Thematic Analysis']
   },
 };
 
