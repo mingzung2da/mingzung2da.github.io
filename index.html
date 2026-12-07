@@ -170,7 +170,7 @@
     background: var(--surface); border: 1px solid var(--border);
     border-radius: 10px; padding: 18px 20px;
     display: flex; gap: 16px; align-items: flex-start;
-    transition: box-shadow 0.2s; cursor: pointer;
+    transition: box-shadow 0.2s; cursor: default;
   }
   .pub-card:hover { box-shadow: 0 4px 16px rgba(0,0,0,0.07); }
   .pub-info { flex: 1; }
@@ -573,8 +573,6 @@ const projects = {
     badge: '<span class="card-badge badge-preparation">Under review</span>',
     title: 'Students’ Perceptions of AI-Generated and Human-Generated Feedback in Higher Education: A Scoping Study',
     meta: 'Columbia University · July 2026',
-    goal: 'Examine how learners perceive feedback differently by its source, AI- or human-generated, and its impact on subsequent learning engagement and performance',
-    detail: 'Identified five common themes of feedback perception',
     status: 'Under review',
     chips: ['Human Perception', 'AI-labeled Feedback', 'Human-labeled Feedback', 'Learning Engagement', 'Performance']
   },
@@ -582,54 +580,20 @@ const projects = {
     badge: '<span class="card-badge badge-preparation">Under review</span>',
     title: 'Early Childhood Teachers’ Adoption and Adaptation of AI: An Interview Study',
     meta: 'Collaboration with Columbia University, Kean University & University of Massachusetts Boston · July 2026',
-    goal: 'Examine Early Childhood Teachers’ Adoption and Adaptation of AI in Teaching',
-    detail: 'Data coded following POWER framework, identified five themes regarding ECE teachers’ current experience with AI in adoption and adaptation in classroom',
     status: 'Under review',
     chips: ['Early Childhood Education', 'Teacher Perceptions', 'Ethical Considerations', 'POWER Framework']
-  },
-
-  r21: {
-    badge: '<span class="card-badge badge-preparation">In preparation</span>',
-    title: 'Trust in Generative AI as a Mechanism of Mental-Health Information Seeking and Help-Seeking Among Young Adults',
-    meta: 'NIH NIMH R21 · Co-Investigator with Dr. Jennifer J. Chen & Dr. Fei Shen · Expected June 2027',
-    goal: '[Add project goal]',
-    detail: '[Add project details]',
-    status: 'Grant proposal in preparation; submission expected June 2027',
-    chips: ['Trust in AI', 'Mental Health', 'Help-Seeking', 'Grant Proposal']
-  },
-  trust: {
-    badge: '<span class="card-badge badge-progress">In progress · IRB approved</span>',
-    title: 'How Cognitive and Affective Trust Change during Social Chatbot Use',
-    meta: 'Kean University · Co-PI with Dr. Jennifer J. Chen (PI) & Dr. Fei Shen (Co-PI) · September 2026',
-    goal: '[Add project goal]',
-    detail: '[Add project details]',
-    status: 'In progress; IRB approved',
-    chips: ['Cognitive Trust', 'Affective Trust', 'Social Chatbot', 'Human-AI Interaction']
   },
   disclosure: {
     badge: '<span class="card-badge badge-progress">In progress · IRB approved</span>',
     title: 'Self-Disclosure to AI vs. Human When Sharing Failure Experience',
     meta: 'Columbia University · PI · Advisor: Dr. Xiaodong Lin-Siegler · April 2026',
-    goal: '[Add project goal]',
-    detail: '[Add project details]',
     status: 'In progress; IRB approved; pilot data analyzed, data collection in progress',
     chips: ['Self-Disclosure', 'AI vs. Human', 'Failure Experience', 'Affective Cognition']
-  },
-  parental: {
-    badge: '<span class="card-badge badge-progress">In progress</span>',
-    title: 'AI-Mediated Parental Support in Informal Mathematics Learning',
-    meta: 'University of Notre Dame · Co-author with Dr. Yoojin Han (PI), Dr. Jennifer J. Chen & Eunsuk Kim · September 2026',
-    goal: '[Add project goal]',
-    detail: '[Add project details]',
-    status: 'In progress; literature search underway, data charting next',
-    chips: ['Parental Support', 'Informal Math Learning', 'AI-Mediated Learning']
   },
    aiid: {
     badge: '<span class="card-badge badge-preparation">Under review</span>',
     title: 'Where AI-Related Harm Occurs in Education: An Analysis of Incidents Involving Teenagers and Young Adults',
     meta: 'Park M., Chen J.J., & Kim E. · November 2026',
-    goal: 'Examine where AI-related harms occur in education for teenagers and young adults, using incidents from the AI Incident Database (AIID)',
-    detail: '94 education-related incidents (K-12: 70, higher education: 24) independently coded by two coders (Cohen’s kappa = .92) into five themes',
     status: 'Under review, International Journal of Artificial Intelligence in Education',
     chips: ['AI Incident Database', 'AI Harm', 'K-12', 'Higher Education', 'Thematic Analysis']
   },
@@ -641,10 +605,6 @@ function openModal(id) {
     <div class="modal-badge">${p.badge}</div>
     <div class="modal-title">${p.title}</div>
     <div class="modal-meta">${p.meta}</div>
-    <div class="modal-section-label">Goal</div>
-    <div class="modal-desc">${p.goal}</div>
-    <div class="modal-section-label">Details</div>
-    <div class="modal-desc">${p.detail}</div>
     <div class="modal-section-label">Status</div>
     <div class="modal-desc">${p.status}</div>
     <div class="modal-section-label">Keywords</div>
